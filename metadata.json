@@ -1,0 +1,6 @@
+{
+  "name": "FootDirect",
+  "description": "Application de football en direct avec scores en temps réel, statistiques, compositions, classements et actualités françaises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
